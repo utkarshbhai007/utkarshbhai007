@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:F85D7F,100:F8D866&height=200&section=header&text=Utkarsh%20Barad&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20%26%20Chief%20Architect%20@Udaan%20Works%20|%207x%20Hackathon%20Winner%20|%20SDE%20II&descAlignY=60&descSize=17" alt="Header Banner"/>
+<!-- Animated Venom Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:F85D7F,100:F8D866&height=200&section=header&text=Utkarsh%20Barad&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Founder%20at%20Udaan%20Works%20-%207x%20Hackathon%20Winner%20-%20SDE%20II&descAlignY=65&descSize=17" alt="Header Banner"/>
 
 # 👋 Hey there, I'm Utkarsh Barad
 
