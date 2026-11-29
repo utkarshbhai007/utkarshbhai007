@@ -1,20 +1,22 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:F85D7F,100:F8D866&height=200&section=header&text=Utkarsh%20Barad&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20@udaan.works%20|%207x%20Hackathon%20Winner%20|%20SDE%20II&descAlignY=60&descSize=18" alt="Header Banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:F85D7F,100:F8D866&height=200&section=header&text=Utkarsh%20Barad&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20%26%20Chief%20Architect%20@Udaan%20Works%20|%207x%20Hackathon%20Winner%20|%20SDE%20II&descAlignY=60&descSize=17" alt="Header Banner"/>
 
 # 👋 Hey there, I'm Utkarsh Barad
 
-### Founder @udaan.works | 7x Hackathon Winner 🏆 | Software Development Engineer II | Top 0.2% in India ⚡
+### Founder & Chief Architect @ [Udaan Works](https://www.udaanworks.com) | 7x Hackathon Winner 🏆 | Software Development Engineer II | Top 0.2% in India ⚡
 
 <!-- Animated Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F85D7F&center=true&vCenter=true&multiline=false&width=700&lines=Building+Spabibo+%26+Scaling+Udaanworks+%F0%9F%9A%80;7x+Hackathon+Winner+%F0%9F%8F%86+%7C+Top+0.2%25+in+India+%E2%9A%A1;Turning+Caffeine+into+Scalable+SaaS+MVPs+%E2%98%95;Let's+Talk+About+React%2C+Next.js+%26+AI+Automation+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F85D7F&center=true&vCenter=true&multiline=false&width=720&lines=Building+Udaan+Works+%E2%80%94+MVPs+in+Under+2+Weeks+%F0%9F%9A%80;7x+Hackathon+Winner+%F0%9F%8F%86+%7C+National+%26+Global+Grand+Finalist;Software+Development+Engineer+II+%7C+Top+0.2%25+in+India+%E2%9A%A1;Turning+Caffeine+into+Scalable+SaaS+%26+AI+Products+%E2%98%95;Let's+Talk+About+React%2C+Next.js+%26+AI+Automation+%F0%9F%A4%96" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=utkarshbhai007&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/utkarshbhai007)
+[![GitHub Followers](https://img.shields.io/github/followers/utkarshbhai007?label=Followers&color=F85D7F&style=for-the-badge&logo=github)](https://github.com/utkarshbhai007?tab=followers)
+[![GitHub Stars](https://img.shields.io/github/stars/utkarshbhai007?label=Stars&color=F8D866&style=for-the-badge&logo=github)](https://github.com/utkarshbhai007?tab=repositories)
 
 </div>
 
@@ -22,21 +24,29 @@
 
 ## 🚀 About Me
 
-I'm a passionate full-stack developer and entrepreneur who turns caffeine into code. With 7 hackathon wins under my belt, I specialize in building scalable SaaS products and bringing MVPs to life at lightning speed.
+I'm a passionate full-stack developer, technical architect, and entrepreneur based in **Gandhinagar, India** (serving global clients) who turns caffeine into code. As the **Founder & Chief Architect of [Udaan Works](https://www.udaanworks.com)** and with **7 hackathon wins** under my belt, I specialize in acting as a technical co-founder for startups—building scalable SaaS products, AI-powered platforms, and market-ready MVPs at lightning speed.
 
 ```typescript
 const utkarsh = {
-    currentFocus: ["Building Spabibo", "Scaling Udaanworks"],
+    role: "Founder & Chief Architect @ Udaan Works | SDE II",
+    currentFocus: ["Building Udaan Works", "2-Week Startup MVPs", "AI-Powered SaaS"],
     learning: ["Advanced React/Next.js", "AI Automation"],
-    collaboration: ["SaaS MVPs", "Hackathons"],
-    askMeAbout: ["React", "MVPs", "Hackathon strategies"],
+    collaboration: ["SaaS MVPs", "Hackathons", "Technical Co-Founding"],
+    askMeAbout: ["React", "Next.js", "MVPs", "Hackathon strategies"],
     funFact: "7x hackathon winner who loves late-night debugging 🌙"
 };
 ```
 
+## 🏅 Highlights & Leadership
+
+- 🏢 **Founder & Chief Architect @ [Udaan Works](https://www.udaanworks.com):** Leading a tech development & MVP-building agency turning startup ideas into enterprise-grade web, mobile, and AI products in under 2 weeks.
+- 🏆 **7x Hackathon Winner & Grand Finalist:** Serial hackathon champion across national & international stages, plus organizer of **SOUlVATHON**.
+- 🤖 **AI & Product Engineering:** Architected AI-powered platforms like **ResumeOS** and mentored impactful tech & mental-health initiatives like **Mansitra**.
+- ⚡ **Competitive Programmer:** Top **0.2%** in India with strong algorithmic problem-solving on LeetCode.
+
 ## 🎯 What I'm Up To
 
-- 🔭 **Currently Building:** Spabibo & scaling Udaanworks
+- 🔭 **Currently Building:** Building Udaan Works & shipping high-velocity startup MVPs
 - 🌱 **Learning:** Advanced React/Next.js & AI automation
 - 👯 **Looking to Collaborate:** SaaS MVPs and hackathons
 - 🤝 **Seeking:** Partnerships and exciting client projects
@@ -132,7 +142,7 @@ const utkarsh = {
 
 </div>
 
-## 📊 GitHub Stats
+## 📊 GitHub & LeetCode Stats
 
 <div align="center">
 
@@ -142,9 +152,19 @@ const utkarsh = {
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=utkarshbhai007&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=utkarshbhai007&bg_color=0D1117&color=F85D7F&line=F8D866&point=FFFFFF&area=true&hide_border=true)
+![Profile Summary & Activity Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=utkarshbhai007&theme=radical)
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/utkarshbarad09?theme=radical&font=Fira%20Code&ext=heatmap)
 
 ![Snake animation](https://raw.githubusercontent.com/utkarshbhai007/utkarshbhai007/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+## ✍️ Dev Quote
+
+<div align="center">
+
+![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 </div>
 
