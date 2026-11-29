@@ -1,14 +1,24 @@
 <div align="center">
 
+<!-- Animated Wave Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:F85D7F,100:F8D866&height=200&section=header&text=Utkarsh%20Barad&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Founder%20@udaan.works%20|%207x%20Hackathon%20Winner%20|%20SDE%20II&descAlignY=60&descSize=18" alt="Header Banner"/>
+
 # 👋 Hey there, I'm Utkarsh Barad
 
 ### Founder @udaan.works | 7x Hackathon Winner 🏆 | Software Development Engineer II | Top 0.2% in India ⚡
+
+<!-- Animated Typing SVG -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F85D7F&center=true&vCenter=true&multiline=false&width=700&lines=Building+Spabibo+%26+Scaling+Udaanworks+%F0%9F%9A%80;7x+Hackathon+Winner+%F0%9F%8F%86+%7C+Top+0.2%25+in+India+%E2%9A%A1;Turning+Caffeine+into+Scalable+SaaS+MVPs+%E2%98%95;Let's+Talk+About+React%2C+Next.js+%26+AI+Automation+%F0%9F%A4%96" alt="Typing SVG" />
+</a>
+
+<br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=utkarshbhai007&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/utkarshbhai007)
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:F85D7F,100:F8D866&height=3" alt="Divider"/>
 
 ## 🚀 About Me
 
@@ -16,11 +26,11 @@ I'm a passionate full-stack developer and entrepreneur who turns caffeine into c
 
 ```typescript
 const utkarsh = {
-    currentFocus: ["Building Spabibo", "Scaling Udaanworks"],
-    learning: ["Advanced React/Next.js", "AI Automation"],
-    collaboration: ["SaaS MVPs", "Hackathons"],
-    askMeAbout: ["React", "MVPs", "Hackathon strategies"],
-    funFact: "7x hackathon winner who loves late-night debugging 🌙"
+    currentFocus: ["Building Spabibo", "Scaling Udaanworks"],
+    learning: ["Advanced React/Next.js", "AI Automation"],
+    collaboration: ["SaaS MVPs", "Hackathons"],
+    askMeAbout: ["React", "MVPs", "Hackathon strategies"],
+    funFact: "7x hackathon winner who loves late-night debugging 🌙"
 };
 ```
 
@@ -53,6 +63,8 @@ const utkarsh = {
 - 🎨 **Portfolio:** [udaanworks.com/work](https://www.udaanworks.com/work)
 - 📝 **Blog:** [LinkedIn Articles](https://www.linkedin.com/in/utkarsh-barad/)
 - 📄 **Resume:** [View My Experience](https://docs.google.com/document/d/1rG1D1L_TxPUGuGee77cQ3MDm6Y1qV2PkuZr8JoqyzE0/edit?usp=sharing)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:F85D7F,100:F8D866&height=3" alt="Divider"/>
 
 ## 🛠️ Tech Stack
 
@@ -110,6 +122,8 @@ const utkarsh = {
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white)
 ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobe-illustrator&logoColor=white)
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:F85D7F,100:F8D866&height=3" alt="Divider"/>
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
@@ -128,6 +142,10 @@ const utkarsh = {
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=utkarshbhai007&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F)
 
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=utkarshbhai007&bg_color=0D1117&color=F85D7F&line=F8D866&point=FFFFFF&area=true&hide_border=true)
+
+![Snake animation](https://raw.githubusercontent.com/utkarshbhai007/utkarshbhai007/output/github-contribution-grid-snake-dark.svg)
+
 </div>
 
 ---
@@ -137,5 +155,8 @@ const utkarsh = {
 ### 💡 "First, solve the problem. Then, write the code." - Utkarsh Barad
 
 **Thanks for visiting! Let's build something amazing together! 🚀**
+
+<!-- Animated Wave Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:F85D7F,100:F8D866&height=120&section=footer" alt="Footer Banner"/>
 
 </div>
